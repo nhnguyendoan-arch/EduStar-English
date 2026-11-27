@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EduStar English 3.0 | Học tiếng Anh thông minh</title>
+    <title>EduStar English 3.2 | Học tiếng Anh thông minh</title>
     <meta name="description" content="EduStar English: học tiếng Anh theo lộ trình, luyện từ vựng, ngữ pháp, nghe nói và ôn tập dành cho nhiều độ tuổi." />
     <meta name="theme-color" content="#fef9c3" />
     <!-- Tailwind CSS CDN -->
@@ -134,7 +134,7 @@
 
     <div class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-3">
       <div class="rounded-xl border border-sky-200 bg-sky-50 px-4 py-2 text-xs text-sky-900">
-        <strong>EduStar 3.0:</strong> Bài học, trò chơi và tiến trình chạy trên trình duyệt. Luyện giọng nói phụ thuộc trình duyệt/thiết bị; AI trực tuyến cần cấu hình khóa API an toàn trên Netlify. Dữ liệu hiện lưu trên thiết bị, chưa đồng bộ hồ sơ.
+        <strong>EduStar 3.2:</strong> Bài học, trò chơi và tiến trình chạy trên trình duyệt. Luyện giọng nói phụ thuộc trình duyệt/thiết bị; AI trực tuyến cần cấu hình khóa API an toàn trên Netlify. Dữ liệu hiện lưu trên thiết bị, chưa đồng bộ hồ sơ.
       </div>
     </div>
 
@@ -241,7 +241,7 @@
                 <div class="space-y-2">
                     <div class="flex justify-between text-xs font-bold text-amber-950">
                         <span>Tổng tiến độ chinh phục khóa học (Units 1 - 6 & Thực hành)</span>
-                        <span id="overall-progress-text">0 / 24 câu bài tập SGK</span>
+                        <span id="overall-progress-text">0 / 24 câu luyện tập Units 1–6</span>
                     </div>
                     <div class="w-full h-4 bg-amber-100 rounded-full overflow-hidden border border-amber-200 p-0.5">
                         <div id="overall-progress-bar" class="h-full bg-gradient-to-r from-amber-400 to-emerald-500 rounded-full transition-all duration-500" style="width: 0%"></div>
@@ -262,7 +262,7 @@
                     <div class="p-4 bg-purple-50/80 rounded-2xl border border-purple-200 space-y-1">
                         <span class="text-xs font-bold text-purple-800">🎮 Mini Game & Luyện nói</span>
                         <p class="text-2xl font-black text-purple-950"><span id="stat-game-wins">0</span> <span class="text-sm font-semibold text-slate-500">từ đúng</span></p>
-                        <p class="text-[11px] text-purple-700 font-semibold">Luyện phát âm: <span id="stat-speak-done">0</span>/10 câu</p>
+                        <p class="text-[11px] text-purple-700 font-semibold">Luyện phát âm: <span id="stat-speak-done">0</span>/30 câu</p>
                     </div>
                     <div class="p-4 bg-emerald-50/80 rounded-2xl border border-emerald-200 space-y-1">
                         <span class="text-xs font-bold text-emerald-800">📝 Điểm Đề Thi Thử</span>
@@ -317,7 +317,7 @@
 
         <section id="tab-pathway" class="tab-content hidden space-y-6">
           <div class="rounded-3xl bg-gradient-to-br from-indigo-950 via-slate-900 to-violet-950 text-white p-7 sm:p-10 shadow-xl">
-            <div class="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-bold tracking-wide">EDUSTAR 3.0 · PERSONAL LEARNING PATHWAY</div>
+            <div class="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-bold tracking-wide">EDUSTAR 3.2 · PERSONAL LEARNING PATHWAY</div>
             <h2 class="mt-4 text-3xl sm:text-4xl font-black">Your English. Your Journey.</h2>
             <p class="mt-3 max-w-2xl text-indigo-100">Lộ trình học theo độ tuổi, mục tiêu và thời gian. Khảo sát đầu vào để nhận gợi ý điểm bắt đầu.</p>
             <div class="mt-5 flex flex-wrap gap-2 text-xs"><span class="rounded-full bg-white/10 px-3 py-2">🎧 Listening</span><span class="rounded-full bg-white/10 px-3 py-2">🎙️ Speaking</span><span class="rounded-full bg-white/10 px-3 py-2">📖 Reading</span><span class="rounded-full bg-white/10 px-3 py-2">✍️ Writing</span><span class="rounded-full bg-white/10 px-3 py-2">🧠 Grammar & Vocabulary</span></div>
@@ -367,7 +367,7 @@
                     <h2 class="text-2xl font-bold text-amber-950">Danh sách bài học & Bộ bài tập thực hành (Units 1 - 6)</h2>
                     <p class="text-xs text-emerald-700 font-semibold mt-0.5"><i class="fa-solid fa-circle-info mr-1"></i> Hoàn thành ít nhất 2 bài tập để mở khóa các chuyến tham quan kỳ quan thế giới!</p>
                 </div>
-                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">Tổng cộng 24 bài tập chuẩn SGK</span>
+                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">24 câu luyện tập nền tảng theo chủ đề Units 1–6</span>
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -713,13 +713,22 @@
                     </div>
                 </div>
             </div>
+
+            <div class="bg-gradient-to-br from-indigo-50 to-white p-5 sm:p-6 rounded-2xl border-2 border-indigo-200 shadow-sm space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div><h3 class="text-lg font-black text-indigo-950">🚀 Phòng luyện tập mở rộng – câu hỏi mới mỗi lượt</h3><p class="text-xs text-slate-600 mt-1">Tự tạo 10 câu trắc nghiệm từ ngân hàng từ vựng mở rộng. Mỗi lượt sẽ chọn bộ câu khác để bạn tiếp tục luyện.</p></div>
+                    <button type="button" onclick="startAdaptivePractice()" class="px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl text-xs shadow-sm">🔄 Tạo 10 câu mới</button>
+                </div>
+                <div id="adaptive-lesson-questions" class="grid grid-cols-1 md:grid-cols-2 gap-3"><p class="text-sm text-slate-500">Bấm “Tạo 10 câu mới” để bắt đầu luyện tập.</p></div>
+                <div class="flex flex-col sm:flex-row gap-3 items-center"><button type="button" onclick="gradeAdaptivePractice()" id="adaptive-grade-btn" class="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl text-xs">Chấm 10 câu</button><p id="adaptive-lesson-result" class="text-sm font-bold text-indigo-950" aria-live="polite"></p></div>
+            </div>
         </section>
 
         <!-- TAB 3: VOCABULARY -->
         <section id="tab-vocab" class="tab-content hidden space-y-6">
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
                 <h2 class="text-2xl font-bold text-amber-950">Bộ Thẻ Từ Vựng 3D (Flashcards)</h2>
-                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">10 Từ vựng chọn lọc</span>
+                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">Ngân hàng từ vựng mở rộng</span>
             </div>
             
             <div class="max-w-md mx-auto bg-white p-6 sm:p-8 rounded-3xl border-2 border-amber-300 shadow-lg text-center space-y-6">
@@ -755,7 +764,7 @@
         <section id="tab-games" class="tab-content hidden space-y-6">
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
                 <h2 class="text-2xl font-bold text-amber-950">Mini Game Ghép Từ (Word Unscramble)</h2>
-                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">Level <span id="game-level-num">1</span> / 5</span>
+                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">Lượt <span id="game-level-num">1</span> · Ngân hàng <span id="game-level-total">0</span> từ</span>
             </div>
 
             <div class="max-w-lg mx-auto bg-white p-6 sm:p-8 rounded-3xl border-2 border-amber-300 shadow-md space-y-6 text-center">
@@ -765,15 +774,15 @@
                 </div>
 
                 <div class="py-4 bg-amber-50 rounded-2xl border border-amber-200">
-                    <span id="scrambled-letters" class="text-2xl sm:text-3xl font-black text-amber-950 tracking-widest font-mono">A C T E L I O N G N</span>
+                    <span id="scrambled-letters" class="text-2xl sm:text-3xl font-black text-amber-950 tracking-widest font-mono">Đang tạo chữ...</span>
                 </div>
 
                 <p id="game-hint-text" class="text-xs text-amber-800 italic font-semibold">💡 Gợi ý: Hành động sưu tầm đồ vật...</p>
 
                 <div class="space-y-3">
-                    <input type="text" id="game-word-input" placeholder="Nhập từ đúng tại đây..." class="w-full px-4 py-3 rounded-xl border-2 border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 font-bold text-center uppercase tracking-wider text-amber-950">
+                    <input type="text" id="game-word-input" autocomplete="off" autocapitalize="characters" placeholder="Nhập từ đúng tại đây..." class="w-full px-4 py-3 rounded-xl border-2 border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 font-bold text-center uppercase tracking-wider text-amber-950">
                     <div class="flex gap-3">
-                        <button type="button" onclick="checkGameWord()" class="flex-1 py-3 bg-amber-400 hover:bg-amber-500 text-amber-950 font-bold rounded-xl shadow-md transition text-sm cursor-pointer">Kiểm tra đáp án ✅</button>
+                        <button type="button" id="game-check-btn" onclick="checkGameWord()" class="flex-1 py-3 bg-amber-400 hover:bg-amber-500 text-amber-950 font-bold rounded-xl shadow-md transition text-sm cursor-pointer">Kiểm tra đáp án ✅</button>
                         <button type="button" onclick="skipGameWord()" class="px-4 py-3 bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold rounded-xl transition text-sm cursor-pointer">Bỏ qua ➡️</button>
                     </div>
                 </div>
@@ -918,7 +927,7 @@
                     <h2 class="text-2xl font-bold text-amber-950">Phòng Luyện Phát Âm AI 🎙️</h2>
                     <p class="text-xs text-slate-600 mt-0.5">Nhấn ghi âm, đọc to 10 câu tiếng Anh vào micro để hệ thống AI nhận diện giọng nói và chấm điểm!</p>
                 </div>
-                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">Hoàn thành: <span id="speak-count-text">0</span>/10 câu</span>
+                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full">Hoàn thành: <span id="speak-count-text">0</span>/30 câu</span>
             </div>
 
             <div class="max-w-xl mx-auto bg-white p-6 sm:p-8 rounded-3xl border-2 border-amber-300 shadow-lg text-center space-y-5">
@@ -972,9 +981,9 @@
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
                 <div>
                     <h2 class="text-2xl font-bold text-amber-950">Đề Thi Thử Tổng Hợp (Units 1 - 6) 📝</h2>
-                    <p class="text-xs text-slate-600 mt-0.5">Gồm 15 câu trắc nghiệm (A, B, C, D) và 5 câu viết lại câu theo chủ đề SGK — Chấm điểm & giải thích chi tiết!</p>
+                    <p class="text-xs text-slate-600 mt-0.5">Mỗi lượt tạo 15 câu trắc nghiệm (A, B, C, D) và 5 câu viết theo chủ đề Units 1 - 6 từ ngân hàng câu hỏi mở rộng — Chấm điểm & giải thích chi tiết!</p>
                 </div>
-                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full border border-amber-300">Tổng: 20 câu (Thang điểm 10)</span>
+                <span class="bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-full border border-amber-300">Mỗi lượt: 20 câu mới (Thang điểm 10)</span>
             </div>
 
             <div class="max-w-3xl mx-auto bg-white p-6 sm:p-8 rounded-3xl border-2 border-amber-300 shadow-lg space-y-6">
@@ -1172,7 +1181,7 @@
                 <p id="travel-vi-phrase" class="text-xs text-slate-500 italic"></p>
             </div>
 
-            <button type="button" onclick="closeTravelModal()" class="w-full py-3 bg-amber-400 hover:bg-amber-500 text-amber-950 font-bold rounded-xl shadow-md transition cursor-pointer">Hoàn thành tham quan (+15 XP & +1 ⭐ Huy hiệu) 🌟</button>
+            <button id="travel-complete-btn" type="button" onclick="closeTravelModal()" class="w-full py-3 bg-amber-400 hover:bg-amber-500 text-amber-950 font-bold rounded-xl shadow-md transition cursor-pointer">Hoàn thành tham quan (+15 XP & +1 ⭐ Huy hiệu) 🌟</button>
         </div>
     </div>
 
@@ -1318,13 +1327,18 @@
                 unlockedRewards: ['char_default'],
                 equippedCompanion: 'char_default',
                 speakProgress: 0,
+                speakRewardedSentences: [],
                 gameCompleted: false,
                 gameWins: 0,
+                gameRewardedWords: [],
+                adaptiveRewardedWords: [],
                 quizCompleted: false,
                 quizScore: null,
                 visitedPlaces: [],
                 vocabViewed: [0],
                 unitAnswers: { 1: {}, 2: {}, 3: {}, 4: {}, 5: {}, 6: {} },
+                unitRewardedQuestions: {},
+                unitRewardedCompletions: [],
                 claimedQuests: { game: false, speak: false, quiz: false }
             };
         }
@@ -1623,7 +1637,7 @@
             var overallBadge = document.getElementById('overall-progress-badge');
             if (overallBadge) overallBadge.innerText = "Hoàn thành: " + overallPct + "%";
             var overallText = document.getElementById('overall-progress-text');
-            if (overallText) overallText.innerText = totalAnswered + " / 24 câu bài tập SGK";
+            if (overallText) overallText.innerText = totalAnswered + " / 24 câu luyện tập Units 1–6";
             var overallBar = document.getElementById('overall-progress-bar');
             if (overallBar) overallBar.style.width = overallPct + "%";
 
@@ -1835,284 +1849,144 @@
             { en: "Exhibition", vi: "Cuộc triển lãm", phonetic: "/ˌek.səˈbɪʃ.ən/", ex: "The science exhibition was amazing.", emoji: "🖼️", cat: "Education" }
         ];
 
+        // EduStar 3.2: học liệu bổ trợ mở rộng A1-B1, được trộn vào thẻ từ và Mini Game.
+        vocabList = vocabList.concat([
+            {en:"Ability",vi:"Khả năng",phonetic:"/əˈbɪləti/",ex:"Reading improves your ability to learn.",emoji:"💡",cat:"Education"},
+            {en:"Achieve",vi:"Đạt được",phonetic:"/əˈtʃiːv/",ex:"You can achieve your goals with practice.",emoji:"🏆",cat:"Education"},
+            {en:"Active",vi:"Năng động",phonetic:"/ˈæktɪv/",ex:"My grandparents are still active.",emoji:"⚡",cat:"People"},
+            {en:"Advice",vi:"Lời khuyên",phonetic:"/ədˈvaɪs/",ex:"My teacher gave me useful advice.",emoji:"🗣️",cat:"People"},
+            {en:"Ancient",vi:"Cổ xưa",phonetic:"/ˈeɪnʃənt/",ex:"We visited an ancient temple.",emoji:"🏛️",cat:"History"},
+            {en:"Animal",vi:"Động vật",phonetic:"/ˈænɪməl/",ex:"The panda is a beautiful animal.",emoji:"🐼",cat:"Nature"},
+            {en:"Arrange",vi:"Sắp xếp",phonetic:"/əˈreɪndʒ/",ex:"Please arrange the books on the shelf.",emoji:"📚",cat:"Daily Life"},
+            {en:"Attend",vi:"Tham dự",phonetic:"/əˈtend/",ex:"I attend an English club every Friday.",emoji:"🏫",cat:"Education"},
+            {en:"Balance",vi:"Sự cân bằng",phonetic:"/ˈbæləns/",ex:"A healthy life needs a good balance.",emoji:"⚖️",cat:"Healthy Living"},
+            {en:"Behaviour",vi:"Hành vi",phonetic:"/bɪˈheɪvjər/",ex:"Good behaviour is important at school.",emoji:"🤝",cat:"People"},
+            {en:"Believe",vi:"Tin tưởng",phonetic:"/bɪˈliːv/",ex:"I believe that you can do it.",emoji:"🌟",cat:"People"},
+            {en:"Careful",vi:"Cẩn thận",phonetic:"/ˈkerfəl/",ex:"Be careful when you cross the road.",emoji:"⚠️",cat:"Daily Life"},
+            {en:"Celebrate",vi:"Ăn mừng",phonetic:"/ˈselɪbreɪt/",ex:"We celebrate Tet with our family.",emoji:"🎊",cat:"Culture"},
+            {en:"Challenge",vi:"Thử thách",phonetic:"/ˈtʃælɪndʒ/",ex:"Learning a language is a fun challenge.",emoji:"🧩",cat:"Education"},
+            {en:"Character",vi:"Tính cách; nhân vật",phonetic:"/ˈkærəktər/",ex:"Honesty is an important character trait.",emoji:"🙂",cat:"People"},
+            {en:"Cheerful",vi:"Vui vẻ",phonetic:"/ˈtʃɪrfəl/",ex:"She is always cheerful in the morning.",emoji:"😊",cat:"People"},
+            {en:"Choose",vi:"Lựa chọn",phonetic:"/tʃuːz/",ex:"Choose a book that interests you.",emoji:"☑️",cat:"Daily Life"},
+            {en:"Compare",vi:"So sánh",phonetic:"/kəmˈper/",ex:"Compare the two pictures carefully.",emoji:"🔍",cat:"Education"},
+            {en:"Community",vi:"Cộng đồng",phonetic:"/kəˈmjuːnəti/",ex:"We should help our community.",emoji:"🏘️",cat:"Community"},
+            {en:"Confident",vi:"Tự tin",phonetic:"/ˈkɑːnfɪdənt/",ex:"She feels confident when speaking English.",emoji:"💪",cat:"People"},
+            {en:"Connect",vi:"Kết nối",phonetic:"/kəˈnekt/",ex:"Music can connect people.",emoji:"🔗",cat:"Arts & Music"},
+            {en:"Conversation",vi:"Cuộc hội thoại",phonetic:"/ˌkɑːnvərˈseɪʃən/",ex:"We had a short conversation in English.",emoji:"💬",cat:"Education"},
+            {en:"Creative",vi:"Sáng tạo",phonetic:"/kriˈeɪtɪv/",ex:"The students made creative posters.",emoji:"🎨",cat:"Arts & Music"},
+            {en:"Crowded",vi:"Đông đúc",phonetic:"/ˈkraʊdɪd/",ex:"The market is crowded at weekends.",emoji:"👥",cat:"Places"},
+            {en:"Delightful",vi:"Thú vị; dễ chịu",phonetic:"/dɪˈlaɪtfəl/",ex:"We had a delightful afternoon.",emoji:"🌼",cat:"Describing"},
+            {en:"Develop",vi:"Phát triển",phonetic:"/dɪˈveləp/",ex:"Reading helps develop your imagination.",emoji:"📈",cat:"Education"},
+            {en:"Direction",vi:"Phương hướng",phonetic:"/dəˈrekʃən/",ex:"Could you show me the direction to the station?",emoji:"🧭",cat:"Travel"},
+            {en:"Disease",vi:"Bệnh tật",phonetic:"/dɪˈziːz/",ex:"Exercise can help prevent disease.",emoji:"🩺",cat:"Healthy Living"},
+            {en:"Distance",vi:"Khoảng cách",phonetic:"/ˈdɪstəns/",ex:"The distance to school is two kilometres.",emoji:"📏",cat:"Travel"},
+            {en:"Education",vi:"Giáo dục",phonetic:"/ˌedʒuˈkeɪʃən/",ex:"Education opens many opportunities.",emoji:"🎓",cat:"Education"},
+            {en:"Effort",vi:"Nỗ lực",phonetic:"/ˈefərt/",ex:"Your effort will bring progress.",emoji:"💪",cat:"Education"},
+            {en:"Energy",vi:"Năng lượng",phonetic:"/ˈenərdʒi/",ex:"Fruit gives us energy.",emoji:"🔋",cat:"Healthy Living"},
+            {en:"Enjoyable",vi:"Thú vị",phonetic:"/ɪnˈdʒɔɪəbəl/",ex:"The school trip was enjoyable.",emoji:"😄",cat:"Describing"},
+            {en:"Equipment",vi:"Thiết bị",phonetic:"/ɪˈkwɪpmənt/",ex:"The science room has new equipment.",emoji:"🧰",cat:"Education"},
+            {en:"Excellent",vi:"Xuất sắc",phonetic:"/ˈeksələnt/",ex:"You did an excellent job.",emoji:"🌟",cat:"Describing"},
+            {en:"Familiar",vi:"Quen thuộc",phonetic:"/fəˈmɪliər/",ex:"This song sounds familiar to me.",emoji:"🏡",cat:"Describing"},
+            {en:"Favourite",vi:"Yêu thích",phonetic:"/ˈfeɪvərɪt/",ex:"English is my favourite subject.",emoji:"❤️",cat:"Education"},
+            {en:"Fitness",vi:"Thể lực",phonetic:"/ˈfɪtnəs/",ex:"Walking is good for your fitness.",emoji:"🏃",cat:"Healthy Living"},
+            {en:"Flexible",vi:"Linh hoạt",phonetic:"/ˈfleksəbəl/",ex:"We need a flexible study plan.",emoji:"🤸",cat:"Education"},
+            {en:"Forecast",vi:"Dự báo",phonetic:"/ˈfɔːrkæst/",ex:"The weather forecast says it will rain.",emoji:"🌦️",cat:"Nature"},
+            {en:"Generous",vi:"Hào phóng",phonetic:"/ˈdʒenərəs/",ex:"The generous woman donated books.",emoji:"🎁",cat:"People"},
+            {en:"Geography",vi:"Địa lý",phonetic:"/dʒiˈɑːɡrəfi/",ex:"We learn about countries in geography.",emoji:"🌐",cat:"Education"},
+            {en:"Government",vi:"Chính phủ",phonetic:"/ˈɡʌvərnmənt/",ex:"The government protects national parks.",emoji:"🏢",cat:"Society"},
+            {en:"Grateful",vi:"Biết ơn",phonetic:"/ˈɡreɪtfəl/",ex:"I am grateful for your help.",emoji:"🙏",cat:"People"},
+            {en:"Helpful",vi:"Hay giúp đỡ",phonetic:"/ˈhelpfəl/",ex:"Our neighbours are very helpful.",emoji:"🤗",cat:"People"},
+            {en:"Imagine",vi:"Tưởng tượng",phonetic:"/ɪˈmædʒɪn/",ex:"Imagine living on another planet.",emoji:"💭",cat:"Education"},
+            {en:"Important",vi:"Quan trọng",phonetic:"/ɪmˈpɔːrtənt/",ex:"Sleep is important for good health.",emoji:"❗",cat:"Daily Life"},
+            {en:"Invention",vi:"Phát minh",phonetic:"/ɪnˈvenʃən/",ex:"The telephone was an important invention.",emoji:"💡",cat:"Science"},
+            {en:"Knowledge",vi:"Kiến thức",phonetic:"/ˈnɑːlɪdʒ/",ex:"Books are a source of knowledge.",emoji:"📖",cat:"Education"},
+            {en:"Local",vi:"Địa phương",phonetic:"/ˈloʊkəl/",ex:"We buy food at the local market.",emoji:"🏘️",cat:"Community"},
+            {en:"Memory",vi:"Trí nhớ",phonetic:"/ˈmeməri/",ex:"Games can help improve your memory.",emoji:"🧠",cat:"Education"},
+            {en:"Opportunity",vi:"Cơ hội",phonetic:"/ˌɑːpərˈtuːnəti/",ex:"This course is a good opportunity to learn.",emoji:"🚪",cat:"Education"},
+            {en:"Organize",vi:"Tổ chức; sắp xếp",phonetic:"/ˈɔːrɡənaɪz/",ex:"We organize a book fair every year.",emoji:"🗂️",cat:"Community"},
+            {en:"Patient",vi:"Kiên nhẫn",phonetic:"/ˈpeɪʃənt/",ex:"Be patient when you learn new words.",emoji:"🧘",cat:"People"},
+            {en:"Peaceful",vi:"Yên bình",phonetic:"/ˈpiːsfəl/",ex:"The village is quiet and peaceful.",emoji:"🕊️",cat:"Describing"},
+            {en:"Performance",vi:"Buổi biểu diễn",phonetic:"/pərˈfɔːrməns/",ex:"The dance performance was wonderful.",emoji:"🎭",cat:"Arts & Music"},
+            {en:"Pollute",vi:"Gây ô nhiễm",phonetic:"/pəˈluːt/",ex:"Factories should not pollute rivers.",emoji:"🏭",cat:"Nature"},
+            {en:"Population",vi:"Dân số",phonetic:"/ˌpɑːpjəˈleɪʃən/",ex:"The population of the city is growing.",emoji:"👨‍👩‍👧‍👦",cat:"Society"},
+            {en:"Quality",vi:"Chất lượng",phonetic:"/ˈkwɑːləti/",ex:"Quality education matters to everyone.",emoji:"⭐",cat:"Education"},
+            {en:"Reason",vi:"Lý do",phonetic:"/ˈriːzən/",ex:"What is the reason for your choice?",emoji:"❓",cat:"Education"},
+            {en:"Remember",vi:"Ghi nhớ",phonetic:"/rɪˈmembər/",ex:"I remember new words by using them.",emoji:"🧠",cat:"Education"},
+            {en:"Responsible",vi:"Có trách nhiệm",phonetic:"/rɪˈspɑːnsəbəl/",ex:"We are responsible for our environment.",emoji:"🌱",cat:"People"},
+            {en:"Scientific",vi:"Thuộc khoa học",phonetic:"/ˌsaɪənˈtɪfɪk/",ex:"The students read a scientific article.",emoji:"🔬",cat:"Science"},
+            {en:"Skillful",vi:"Khéo léo",phonetic:"/ˈskɪlfəl/",ex:"She is skillful at making models.",emoji:"🛠️",cat:"People"},
+            {en:"Solution",vi:"Giải pháp",phonetic:"/səˈluːʃən/",ex:"We need a solution to this problem.",emoji:"🧩",cat:"Education"},
+            {en:"Strength",vi:"Sức mạnh",phonetic:"/streŋθ/",ex:"Swimming builds physical strength.",emoji:"💪",cat:"Healthy Living"},
+            {en:"Suitable",vi:"Phù hợp",phonetic:"/ˈsuːtəbəl/",ex:"This book is suitable for beginners.",emoji:"📘",cat:"Education"},
+            {en:"Technology",vi:"Công nghệ",phonetic:"/tekˈnɑːlədʒi/",ex:"Technology changes the way we learn.",emoji:"💻",cat:"Science"},
+            {en:"Tourist",vi:"Khách du lịch",phonetic:"/ˈtʊrɪst/",ex:"Many tourists visit Ha Long Bay.",emoji:"🧳",cat:"Travel"},
+            {en:"Transport",vi:"Giao thông; vận tải",phonetic:"/ˈtrænspɔːrt/",ex:"Public transport reduces traffic.",emoji:"🚌",cat:"Travel"},
+            {en:"Useful",vi:"Hữu ích",phonetic:"/ˈjuːsfəl/",ex:"A dictionary is useful for learners.",emoji:"🧰",cat:"Education"},
+            {en:"Wonderful",vi:"Tuyệt vời",phonetic:"/ˈwʌndərfəl/",ex:"We had a wonderful day together.",emoji:"🌈",cat:"Describing"}
+        ]);
+
+        // EduStar 3.1: ngân hàng học liệu A1-B1 được giữ lại và mở rộng tiếp trong 3.2.
+        // Các mục này là học liệu biên soạn bổ trợ; cần tiếp tục đối chiếu SGK/CEFR khi phát hành chính thức.
+        vocabList = vocabList.concat([
+            { en: "Adventure", vi: "Cuộc phiêu lưu", phonetic: "/ədˈven.tʃər/", ex: "The trip was a great adventure.", emoji: "🧭", cat: "Travel" },
+            { en: "Airport", vi: "Sân bay", phonetic: "/ˈer.pɔːrt/", ex: "We arrived at the airport early.", emoji: "✈️", cat: "Travel" },
+            { en: "Arrive", vi: "Đến nơi", phonetic: "/əˈraɪv/", ex: "What time will the train arrive?", emoji: "🚉", cat: "Travel" },
+            { en: "Beach", vi: "Bãi biển", phonetic: "/biːtʃ/", ex: "We walked along the beach.", emoji: "🏖️", cat: "Travel" },
+            { en: "Bridge", vi: "Cây cầu", phonetic: "/brɪdʒ/", ex: "The bridge crosses the river.", emoji: "🌉", cat: "Places" },
+            { en: "Capital", vi: "Thủ đô", phonetic: "/ˈkæp.ɪ.təl/", ex: "Hanoi is the capital of Vietnam.", emoji: "🏙️", cat: "Places" },
+            { en: "Climate", vi: "Khí hậu", phonetic: "/ˈklaɪ.mət/", ex: "The climate is warm in the south.", emoji: "🌤️", cat: "Nature" },
+            { en: "Culture", vi: "Văn hóa", phonetic: "/ˈkʌl.tʃər/", ex: "We learned about Vietnamese culture.", emoji: "🏮", cat: "Culture" },
+            { en: "Delicious", vi: "Ngon", phonetic: "/dɪˈlɪʃ.əs/", ex: "This vegetable soup is delicious.", emoji: "😋", cat: "Food & Drink" },
+            { en: "Discover", vi: "Khám phá", phonetic: "/dɪˈskʌv.ər/", ex: "Let's discover a new place.", emoji: "🔎", cat: "Travel" },
+            { en: "Environment", vi: "Môi trường", phonetic: "/ɪnˈvaɪ.rən.mənt/", ex: "We should protect the environment.", emoji: "🌍", cat: "Nature" },
+            { en: "Exercise", vi: "Tập thể dục", phonetic: "/ˈek.sər.saɪz/", ex: "Daily exercise keeps us healthy.", emoji: "🏃", cat: "Healthy Living" },
+            { en: "Festival", vi: "Lễ hội", phonetic: "/ˈfes.tɪ.vəl/", ex: "The spring festival is colourful.", emoji: "🎉", cat: "Culture" },
+            { en: "Friendly", vi: "Thân thiện", phonetic: "/ˈfrend.li/", ex: "Our neighbours are friendly.", emoji: "😊", cat: "People" },
+            { en: "Healthy", vi: "Khỏe mạnh", phonetic: "/ˈhel.θi/", ex: "A healthy breakfast gives us energy.", emoji: "💚", cat: "Healthy Living" },
+            { en: "History", vi: "Lịch sử", phonetic: "/ˈhɪs.tər.i/", ex: "I enjoy learning about history.", emoji: "📚", cat: "Education" },
+            { en: "Improve", vi: "Cải thiện", phonetic: "/ɪmˈpruːv/", ex: "Reading can improve your vocabulary.", emoji: "📈", cat: "Education" },
+            { en: "Journey", vi: "Hành trình", phonetic: "/ˈdʒɜːr.ni/", ex: "Our journey took three hours.", emoji: "🧳", cat: "Travel" },
+            { en: "Language", vi: "Ngôn ngữ", phonetic: "/ˈlæŋ.ɡwɪdʒ/", ex: "English is an international language.", emoji: "🗣️", cat: "Education" },
+            { en: "Mountain", vi: "Núi", phonetic: "/ˈmaʊn.tən/", ex: "They climbed the mountain together.", emoji: "⛰️", cat: "Nature" },
+            { en: "Museum", vi: "Bảo tàng", phonetic: "/mjuˈziː.əm/", ex: "We visited the history museum.", emoji: "🏛️", cat: "Places" },
+            { en: "Natural", vi: "Thuộc tự nhiên", phonetic: "/ˈnætʃ.ər.əl/", ex: "The park is a natural habitat.", emoji: "🌿", cat: "Nature" },
+            { en: "Neighbour", vi: "Hàng xóm", phonetic: "/ˈneɪ.bər/", ex: "Our neighbour has a lovely garden.", emoji: "🏡", cat: "People" },
+            { en: "Pollution", vi: "Ô nhiễm", phonetic: "/pəˈluː.ʃən/", ex: "Air pollution is a serious problem.", emoji: "🏭", cat: "Nature" },
+            { en: "Popular", vi: "Phổ biến", phonetic: "/ˈpɑː.pjə.lər/", ex: "Football is popular around the world.", emoji: "⚽", cat: "Culture" },
+            { en: "Practice", vi: "Luyện tập", phonetic: "/ˈpræk.tɪs/", ex: "You should practise English every day.", emoji: "✍️", cat: "Education" },
+            { en: "Prepare", vi: "Chuẩn bị", phonetic: "/prɪˈper/", ex: "Please prepare your books for class.", emoji: "🎒", cat: "Education" },
+            { en: "Protect", vi: "Bảo vệ", phonetic: "/prəˈtekt/", ex: "We must protect wild animals.", emoji: "🛡️", cat: "Nature" },
+            { en: "Science", vi: "Khoa học", phonetic: "/ˈsaɪ.əns/", ex: "Science helps us understand the world.", emoji: "🔬", cat: "Education" },
+            { en: "Season", vi: "Mùa", phonetic: "/ˈsiː.zən/", ex: "Autumn is my favourite season.", emoji: "🍂", cat: "Nature" },
+            { en: "Station", vi: "Nhà ga", phonetic: "/ˈsteɪ.ʃən/", ex: "The bus station is near my school.", emoji: "🚌", cat: "Travel" },
+            { en: "Success", vi: "Thành công", phonetic: "/səkˈses/", ex: "Hard work can lead to success.", emoji: "🏆", cat: "Education" },
+            { en: "Traditional", vi: "Truyền thống", phonetic: "/trəˈdɪʃ.ən.əl/", ex: "Ao dai is traditional Vietnamese clothing.", emoji: "👘", cat: "Culture" },
+            { en: "Understand", vi: "Hiểu", phonetic: "/ˌʌn.dərˈstænd/", ex: "I understand the question now.", emoji: "💡", cat: "Education" },
+            { en: "Useful", vi: "Hữu ích", phonetic: "/ˈjuːs.fəl/", ex: "This dictionary is very useful.", emoji: "📖", cat: "Education" },
+            { en: "Vegetable", vi: "Rau củ", phonetic: "/ˈvedʒ.tə.bəl/", ex: "Eat a variety of vegetables.", emoji: "🥕", cat: "Food & Drink" },
+            { en: "Weather", vi: "Thời tiết", phonetic: "/ˈweð.ər/", ex: "The weather is sunny today.", emoji: "🌦️", cat: "Nature" },
+            { en: "Wonderful", vi: "Tuyệt vời", phonetic: "/ˈwʌn.dər.fəl/", ex: "We had a wonderful holiday.", emoji: "✨", cat: "Travel" },
+            { en: "Wildlife", vi: "Động vật hoang dã", phonetic: "/ˈwaɪld.laɪf/", ex: "The forest is home to diverse wildlife.", emoji: "🐘", cat: "Nature" },
+            { en: "Knowledge", vi: "Kiến thức", phonetic: "/ˈnɑː.lɪdʒ/", ex: "Books give us knowledge.", emoji: "🧠", cat: "Education" },
+            { en: "Beautiful", vi: "Đẹp", phonetic: "/ˈbjuː.tɪ.fəl/", ex: "The landscape is beautiful.", emoji: "🌸", cat: "Describing" },
+            { en: "Careful", vi: "Cẩn thận", phonetic: "/ˈker.fəl/", ex: "Be careful when crossing the road.", emoji: "⚠️", cat: "Daily Life" },
+            { en: "Community", vi: "Cộng đồng", phonetic: "/kəˈmjuː.nə.ti/", ex: "We help people in our community.", emoji: "🤝", cat: "Community" },
+            { en: "Different", vi: "Khác nhau", phonetic: "/ˈdɪf.ər.ənt/", ex: "People have different interests.", emoji: "🔀", cat: "Describing" },
+            { en: "Important", vi: "Quan trọng", phonetic: "/ɪmˈpɔːr.tənt/", ex: "Sleep is important for good health.", emoji: "⭐", cat: "Daily Life" },
+            { en: "Remember", vi: "Ghi nhớ", phonetic: "/rɪˈmem.bər/", ex: "Remember to bring your notebook.", emoji: "🧩", cat: "Education" },
+            { en: "Wonderful", vi: "Tuyệt vời", phonetic: "/ˈwʌn.dər.fəl/", ex: "It was a wonderful experience.", emoji: "🌟", cat: "Describing" }
+        ]);
+
+        var vocabSeenTerms = {};
+        vocabList = vocabList.filter(function(item) {
+            var key = String(item.en || '').toLowerCase().replace(/[^a-z]/g, '');
+            if (!key || vocabSeenTerms[key]) return false;
+            vocabSeenTerms[key] = true;
+            return true;
+        });
+
         var currentCardIdx = 0;
         var isFlipped = false;
-
-        var gameLevels = [
-            { scramble: "A C T E L I O N G N", answer: "COLLECTING", hint: "Hành động sưu tầm đồ vật...", cat: "Hobbies" },
-            { scramble: "G A N I N D E R G", answer: "GARDENING", hint: "Trồng hoa và chăm sóc cây cối...", cat: "Hobbies" },
-            { scramble: "S U N B U R N", answer: "SUNBURN", hint: "Tình trạng da bị cháy nắng...", cat: "Healthy Living" },
-            { scramble: "V O L U N T E E R", answer: "VOLUNTEER", hint: "Người làm việc tình nguyện...", cat: "Community" },
-            { scramble: "C O M P O S E R", answer: "COMPOSER", hint: "Người sáng tác các bản nhạc...", cat: "Arts & Music" }
-        ];
-        var currentGameIdx = 0;
-
-        function showToast(msg) {
-            var box = document.getElementById('toast-box');
-            var text = document.getElementById('toast-message');
-            if (!box || !text) return;
-            text.innerText = msg;
-            box.classList.remove('hidden');
-            clearTimeout(window.toastTimeout);
-            window.toastTimeout = setTimeout(function() {
-                box.classList.add('hidden');
-            }, 3500);
-        }
-
-        function switchTab(tabId) {
-            try {
-                if (tabId !== 'speaking' && typeof isRecordingVoice !== 'undefined' && isRecordingVoice) {
-                    stopVoiceRecording();
-                }
-            } catch (e) {}
-
-            var allTabs = document.querySelectorAll('.tab-content');
-            for (var i = 0; i < allTabs.length; i++) {
-                allTabs[i].classList.add('hidden');
-            }
-
-            var targetTab = document.getElementById('tab-' + tabId);
-            if (targetTab) {
-                targetTab.classList.remove('hidden');
-            }
-
-            var communitySec = document.getElementById('community-feedback-section');
-            if (communitySec) {
-                if (tabId === 'auth') communitySec.classList.add('hidden');
-                else communitySec.classList.remove('hidden');
-            }
-
-            if (tabId === 'speaking') {
-                updateSpeakSentenceUI();
-            }
-
-            var mainNav = document.getElementById('main-nav-bar');
-            if (tabId === 'auth') {
-                if (mainNav) mainNav.classList.add('hidden');
-            } else {
-                if (mainNav) mainNav.classList.remove('hidden');
-            }
-
-            var navBtns = document.querySelectorAll('.nav-btn');
-            for (var j = 0; j < navBtns.length; j++) {
-                navBtns[j].classList.remove('bg-amber-300', 'text-amber-950', 'shadow-sm', 'font-bold');
-                navBtns[j].classList.add('text-slate-700', 'font-semibold');
-            }
-            var activeNav = document.getElementById('nav-' + tabId);
-            if (activeNav) {
-                activeNav.classList.add('bg-amber-300', 'text-amber-950', 'shadow-sm', 'font-bold');
-                activeNav.classList.remove('text-slate-700', 'font-semibold');
-            }
-
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        function syncAllUIFromState() {
-            var loggedOutDiv = document.getElementById('auth-logged-out');
-            var loggedInDiv = document.getElementById('auth-logged-in');
-            var syncStatusText = document.getElementById('save-sync-status');
-            var navProfileBtn = document.getElementById('nav-profile');
-
-            if (currentUser) {
-                if (loggedOutDiv) loggedOutDiv.classList.add('hidden');
-                if (loggedInDiv) loggedInDiv.classList.remove('hidden');
-                if (navProfileBtn) navProfileBtn.classList.remove('hidden');
-                var displayUser = document.getElementById('display-username');
-                if (displayUser) displayUser.innerText = currentUser;
-                var navAvatar = document.getElementById('nav-avatar-icon');
-                if (navAvatar) navAvatar.innerText = appState.avatar || '👤';
-                if (syncStatusText) {
-                    syncStatusText.innerHTML = '<span class="text-emerald-700 font-bold"><i class="fa-solid fa-circle-check mr-1"></i> Đang đăng nhập: ' + currentUser + '</span> — Mọi kết quả bài tập được lưu tự động!';
-                }
-                var commentAuthor = document.getElementById('comment-author-input');
-                if (commentAuthor) commentAuthor.value = currentUser;
-
-                var pUser = document.getElementById('profile-username-input');
-                if (pUser) pUser.value = currentUser;
-                var pPronouns = document.getElementById('profile-pronouns-select');
-                if (pPronouns && appState.pronouns) pPronouns.value = appState.pronouns;
-                var pSchool = document.getElementById('profile-school-input');
-                if (pSchool) pSchool.value = appState.school || '';
-                var pBio = document.getElementById('profile-bio-input');
-                if (pBio) pBio.value = appState.bio || '';
-                selectAvatarOption(appState.avatar || '👤');
-            } else {
-                if (loggedOutDiv) loggedOutDiv.classList.remove('hidden');
-                if (loggedInDiv) loggedInDiv.classList.add('hidden');
-                if (navProfileBtn) navProfileBtn.classList.add('hidden');
-                if (syncStatusText) {
-                    syncStatusText.innerText = 'Dữ liệu học lưu cục bộ trên trình duyệt này; không phải hồ sơ bảo mật và chưa đồng bộ thiết bị.';
-                }
-                var commentAuthor = document.getElementById('comment-author-input');
-                if (commentAuthor && !commentAuthor.value) commentAuthor.value = 'Khách tham quan';
-            }
-
-            var userXpEl = document.getElementById('user-xp');
-            if (userXpEl) userXpEl.innerText = appState.userXP;
-            var userLevelEl = document.getElementById('user-level');
-            if (userLevelEl) userLevelEl.innerText = Math.floor(appState.userXP / 100) + 1;
-            var foodCountEl = document.getElementById('food-count');
-            if (foodCountEl) foodCountEl.innerText = appState.foodCount;
-            var speakCountEl = document.getElementById('speak-count-text');
-            if (speakCountEl) speakCountEl.innerText = appState.speakProgress;
-
-            var activeComp = getActiveCompanion();
-            var homeCompIcon = document.getElementById('home-active-companion-badge');
-            var homeCompLabel = document.getElementById('home-active-companion-label');
-            if (homeCompIcon) homeCompIcon.innerText = activeComp.icon;
-            if (homeCompLabel) homeCompLabel.innerText = activeComp.name;
-
-            var shopAvatar = document.getElementById('shop-active-avatar');
-            var shopName = document.getElementById('shop-active-name');
-            var shopPerk = document.getElementById('shop-active-perk');
-            var shopXp = document.getElementById('shop-xp-display');
-            var shopBadge = document.getElementById('shop-badge-display');
-            if (shopAvatar) shopAvatar.innerText = activeComp.icon;
-            if (shopName) shopName.innerText = activeComp.name;
-            if (shopPerk) shopPerk.innerText = activeComp.perkText;
-            if (shopXp) shopXp.innerText = appState.userXP;
-            if (shopBadge) shopBadge.innerText = appState.foodCount;
-
-            var canHint = hasPetHintAbility();
-            document.querySelectorAll('.pet-hint-btn').forEach(function(btn) {
-                if (canHint) {
-                    btn.classList.remove('hidden');
-                    btn.innerText = activeComp.icon + " Trợ giúp (" + activeComp.name + ")";
-                } else {
-                    btn.classList.add('hidden');
-                }
-            });
-
-            renderRewardsShop();
-            renderProgressDashboard();
-            restoreLessonsFromState();
-            updateQuestsUI();
-        }
-
-        function checkUnitQInteractive(unitNum, qNum, userChoice, correctChoice) {
-            var btnsContainer = document.getElementById('u' + unitNum + '-q' + qNum + '-btns');
-            var msg = document.getElementById('u' + unitNum + '-q' + qNum + '-msg');
-            if (!btnsContainer || !msg) return;
-
-            var buttons = btnsContainer.querySelectorAll('button');
-            buttons.forEach(function(b) {
-                b.disabled = true;
-                b.classList.add('opacity-50', 'cursor-not-allowed');
-            });
-
-            var isCorrect = (userChoice === correctChoice);
-            var expText = (unitExplanations[unitNum] && unitExplanations[unitNum][qNum]) ? unitExplanations[unitNum][qNum] : "";
-            msg.classList.remove('hidden');
-
-            if (isCorrect) {
-                var bonus = getCompanionBonusXP();
-                var totalEarned = 5 + bonus;
-                var bonusNote = bonus > 0 ? (" (gồm +" + bonus + " XP từ " + getActiveCompanion().name + ")") : "";
-                msg.innerHTML = `<p class="font-bold text-emerald-600">✅ Bạn đã đúng! (+${totalEarned} XP${bonusNote})</p>`;
-                appState.userXP += totalEarned;
-            } else {
-                msg.innerHTML = `
-                    <p class="font-bold text-rose-600">❌ Bạn sai rồi!</p>
-                    <div class="mt-1.5 p-2.5 bg-rose-50 border border-rose-200 rounded-lg text-slate-700 leading-relaxed">
-                        <span class="font-bold text-rose-800">💡 Giải thích:</span> ${expText}
-                    </div>
-                `;
-            }
-
-            if (!appState.unitAnswers[unitNum]) appState.unitAnswers[unitNum] = {};
-            appState.unitAnswers[unitNum][qNum] = { choice: userChoice, correct: isCorrect };
-
-            var completedInUnit = Object.keys(appState.unitAnswers[unitNum]).length;
-            if (completedInUnit === 4) {
-                appState.foodCount += 1;
-                showToast("🏅 Chúc mừng! Hoàn thành Unit " + unitNum + ", bạn được thưởng thêm +1 Huy hiệu sao (⭐)!");
-            }
-
-            saveUserProgress();
-            syncAllUIFromState();
-        }
-
-        function resetUnitPractice(unitNum, totalQuestions) {
-            appState.unitAnswers[unitNum] = {};
-            saveUserProgress();
-            syncAllUIFromState();
-            showToast("🔄 Đã đặt lại bài tập Unit " + unitNum + "!");
-        }
-
-        function updateFlashcardUI() {
-            var item = vocabList[currentCardIdx];
-            document.getElementById('vocab-category').innerText = "Chủ đề: " + item.cat;
-            document.getElementById('vocab-current-idx').innerText = currentCardIdx + 1;
-            document.getElementById('vocab-total-idx').innerText = vocabList.length;
-
-            document.getElementById('card-emoji').innerText = item.emoji;
-            document.getElementById('card-en').innerText = item.en;
-            document.getElementById('card-phonetic').innerText = item.phonetic;
-            document.getElementById('card-vi').innerText = item.vi;
-            document.getElementById('card-ex').innerText = '"' + item.ex + '"';
-
-            if (appState.vocabViewed.indexOf(currentCardIdx) === -1) {
-                appState.vocabViewed.push(currentCardIdx);
-                saveUserProgress();
-            }
-
-            var inner = document.getElementById('flashcard-inner');
-            if (isFlipped && inner) {
-                inner.classList.remove('rotate-y-180');
-                isFlipped = false;
-            }
-        }
-
-        function flipFlashcard() {
-            var inner = document.getElementById('flashcard-inner');
-            if (!inner) return;
-            isFlipped = !isFlipped;
-            if (isFlipped) {
-                inner.classList.add('rotate-y-180');
-            } else {
-                inner.classList.remove('rotate-y-180');
-            }
-        }
-
-        function nextFlashcard() {
-            currentCardIdx = (currentCardIdx + 1) % vocabList.length;
-            updateFlashcardUI();
-        }
-
-        function prevFlashcard() {
-            currentCardIdx = (currentCardIdx - 1 + vocabList.length) % vocabList.length;
-            updateFlashcardUI();
-        }
-
-        function updateGameUI() {
-            var lvl = gameLevels[currentGameIdx];
-            document.getElementById('game-level-num').innerText = currentGameIdx + 1;
-            document.getElementById('game-category-tag').innerText = "Chủ đề: " + lvl.cat;
-            document.getElementById('scrambled-letters').innerText = lvl.scramble;
-            document.getElementById('game-hint-text').innerText = "💡 Gợi ý: " + lvl.hint;
-            document.getElementById('game-word-input').value = "";
-        }
-
-        function checkGameWord() {
-            var input = document.getElementById('game-word-input').value.trim().toUpperCase();
-            var target = gameLevels[currentGameIdx].answer;
-            if (input === target) {
-                appState.userXP += 25;
-                appState.gameWins += 1;
-                appState.gameCompleted = true;
-                saveUserProgress();
-                syncAllUIFromState();
-                showToast("🎉 Chính xác! Bạn nhận được +25 XP.");
-                skipGameWord();
-            } else {
-                showToast("Chưa đúng rồi! Gợi ý đáp án là: " + target);
-            }
-        }
-
-        function skipGameWord() {
-            currentGameIdx = (currentGameIdx + 1) % gameLevels.length;
-            updateGameUI();
-        }
 
         // --- REAL MICROPHONE RECORDING & AI SPEECH RECOGNITION (10 Sentences) ---
         var speakSentences = [
@@ -2127,6 +2001,29 @@
             { en: "Water puppetry is a unique traditional art.", phonetic: "/ˈwɔː.tər ˈpʌp.ɪt.ri ɪz ə juːˈniːk trəˈdɪʃ.ən.əl ɑːt/", vi: "Múa rối nước là một loại hình nghệ thuật truyền thống độc đáo." },
             { en: "Volunteering helps us develop our life skills.", phonetic: "/ˌvɑː.lənˈtɪr.ɪŋ helps ʌs dɪˈvel.əp aʊr laɪf skɪlz/", vi: "Hoạt động tình nguyện giúp chúng ta phát triển các kỹ năng sống." }
         ];
+        speakSentences = speakSentences.concat([
+            {en:"I usually read a book before I go to bed.",phonetic:"/aɪ ˈjuːʒuəli riːd ə bʊk bɪˈfɔːr aɪ ɡoʊ tə bed/",vi:"Tôi thường đọc sách trước khi đi ngủ."},
+            {en:"Our class is going to visit the history museum tomorrow.",phonetic:"/aʊər klæs ɪz ˈɡoʊɪŋ tə ˈvɪzɪt ðə ˈhɪstəri mjuˈziːəm təˈmɑːroʊ/",vi:"Ngày mai lớp chúng tôi sẽ thăm bảo tàng lịch sử."},
+            {en:"My sister has been learning English for three years.",phonetic:"/maɪ ˈsɪstər hæz bɪn ˈlɜːrnɪŋ ˈɪŋɡlɪʃ fɔːr θriː jɪrz/",vi:"Chị tôi đã học tiếng Anh được ba năm."},
+            {en:"We should reuse paper bags to protect the environment.",phonetic:"/wi ʃʊd ˌriːˈjuːz ˈpeɪpər bæɡz tə prəˈtekt ði ɪnˈvaɪrənmənt/",vi:"Chúng ta nên tái sử dụng túi giấy để bảo vệ môi trường."},
+            {en:"There are many interesting activities at the school festival.",phonetic:"/ðer ɑːr ˈmeni ˈɪntrəstɪŋ ækˈtɪvətiz æt ðə skuːl ˈfestɪvəl/",vi:"Có nhiều hoạt động thú vị tại lễ hội trường."},
+            {en:"Could you tell me how to get to the nearest bus station?",phonetic:"/kʊd ju tel mi haʊ tə ɡet tə ðə ˈnɪrəst bʌs ˈsteɪʃən/",vi:"Bạn có thể chỉ tôi đường đến bến xe buýt gần nhất không?"},
+            {en:"Eating a balanced diet helps us stay healthy.",phonetic:"/ˈiːtɪŋ ə ˈbælənst ˈdaɪət helps ʌs steɪ ˈhelθi/",vi:"Ăn uống cân bằng giúp chúng ta khỏe mạnh."},
+            {en:"The students are preparing for their science project.",phonetic:"/ðə ˈstuːdənts ɑːr prɪˈperɪŋ fɔːr ðer ˈsaɪəns ˈprɑːdʒekt/",vi:"Các học sinh đang chuẩn bị cho dự án khoa học."},
+            {en:"Although it was raining, we enjoyed the school trip.",phonetic:"/ɔːlˈðoʊ ɪt wəz ˈreɪnɪŋ wi ɪnˈdʒɔɪd ðə skuːl trɪp/",vi:"Mặc dù trời mưa, chúng tôi vẫn thích chuyến đi của trường."},
+            {en:"Volunteers cleaned the beach and collected plastic bottles.",phonetic:"/ˌvɑːlənˈtɪrz kliːnd ðə biːtʃ ænd kəˈlektɪd ˈplæstɪk ˈbɑːtəlz/",vi:"Các tình nguyện viên dọn bãi biển và thu gom chai nhựa."},
+            {en:"Learning a new language takes time and regular practice.",phonetic:"/ˈlɜːrnɪŋ ə nuː ˈlæŋɡwɪdʒ teɪks taɪm ænd ˈreɡjələr ˈpræktɪs/",vi:"Học một ngôn ngữ mới cần thời gian và luyện tập thường xuyên."},
+            {en:"My favourite subject is science because I love experiments.",phonetic:"/maɪ ˈfeɪvərɪt ˈsʌbdʒekt ɪz ˈsaɪəns bɪˈkɔːz aɪ lʌv ɪkˈsperɪmənts/",vi:"Môn học yêu thích của tôi là khoa học vì tôi thích thí nghiệm."},
+            {en:"The ancient building attracts visitors from many countries.",phonetic:"/ði ˈeɪnʃənt ˈbɪldɪŋ əˈtrækts ˈvɪzɪtərz frəm ˈmeni ˈkʌntriz/",vi:"Tòa nhà cổ thu hút du khách từ nhiều quốc gia."},
+            {en:"If you practise every day, your pronunciation will improve.",phonetic:"/ɪf ju ˈpræktɪs ˈevri deɪ jʊr prəˌnʌnsiˈeɪʃən wɪl ɪmˈpruːv/",vi:"Nếu bạn luyện tập mỗi ngày, phát âm của bạn sẽ tiến bộ."},
+            {en:"We must turn off the lights when we leave the room.",phonetic:"/wi mʌst tɜːrn ɔːf ðə laɪts wen wi liːv ðə ruːm/",vi:"Chúng ta phải tắt đèn khi rời khỏi phòng."},
+            {en:"The library is quieter than the school cafeteria.",phonetic:"/ðə ˈlaɪbreri ɪz ˈkwaɪətər ðæn ðə skuːl ˌkæfəˈtɪriə/",vi:"Thư viện yên tĩnh hơn căng tin trường."},
+            {en:"Would you like to join our English speaking club?",phonetic:"/wʊd ju laɪk tə dʒɔɪn aʊər ˈɪŋɡlɪʃ ˈspiːkɪŋ klʌb/",vi:"Bạn có muốn tham gia câu lạc bộ nói tiếng Anh của chúng tôi không?"},
+            {en:"Fresh fruit and vegetables are part of a healthy diet.",phonetic:"/freʃ fruːt ænd ˈvedʒtəbəlz ɑːr pɑːrt əv ə ˈhelθi ˈdaɪət/",vi:"Trái cây và rau tươi là một phần của chế độ ăn lành mạnh."},
+            {en:"Our team worked together to solve the difficult problem.",phonetic:"/aʊər tiːm wɜːrkt təˈɡeðər tə sɑːlv ðə ˈdɪfɪkəlt ˈprɑːbləm/",vi:"Nhóm chúng tôi đã cùng nhau giải quyết vấn đề khó."},
+            {en:"The best way to remember words is to use them in sentences.",phonetic:"/ðə best weɪ tə rɪˈmembər wɜːrdz ɪz tə juːz ðem ɪn ˈsentənsɪz/",vi:"Cách tốt nhất để ghi nhớ từ là dùng chúng trong câu."}
+        ]);
+
         var currentSpeakIdx = 0;
         var isRecordingVoice = false;
         var mediaRecorder = null;
@@ -2353,31 +2250,83 @@
                     completeSpeakMilestone();
                 } else {
                     scoreBanner.className = "p-3 rounded-xl font-bold text-xs flex items-center justify-between bg-amber-100 text-amber-950 border border-amber-300";
-                    scoreBanner.innerHTML = '<span>💡 Độ khớp từ vựng: ' + accuracy + '% — Đã ghi nhận tiến độ!</span><span>+15 XP</span>';
-                    completeSpeakMilestone();
+                    scoreBanner.innerHTML = '<span>💡 Độ khớp từ vựng: ' + accuracy + '% — Hãy luyện lại để đạt từ 50% trở lên.</span><span>Chưa cộng XP</span>';
                 }
             }
         }
 
         function completeSpeakMilestone() {
-            if (appState.speakProgress < 10) {
-                appState.speakProgress++;
-                appState.userXP += 15;
-                saveUserProgress();
-                syncAllUIFromState();
-                showToast("🎙️ Hoàn thành " + appState.speakProgress + "/10 câu luyện nói (+15 XP).");
+            if (!Array.isArray(appState.speakRewardedSentences)) appState.speakRewardedSentences = [];
+            var sentenceKey = String(currentSpeakIdx);
+            if (appState.speakRewardedSentences.indexOf(sentenceKey) !== -1) {
+                showToast('Câu này đã nhận XP trước đó. Bạn vẫn có thể luyện lại để cải thiện phát âm.');
+                return;
             }
+            appState.speakRewardedSentences.push(sentenceKey);
+            appState.speakProgress = appState.speakRewardedSentences.length;
+            appState.userXP += 15;
+            saveUserProgress();
+            syncAllUIFromState();
+            showToast("🎙️ Hoàn thành " + appState.speakProgress + "/" + speakSentences.length + " câu luyện nói (+15 XP).");
         }
 
         function finishSpeakingLab() {
             var completedCount = appState.speakProgress;
-            var proportionalScore = Math.round((completedCount / 10) * 10);
-            if (proportionalScore < 5 && completedCount >= 5) proportionalScore = 5;
-            showToast("🏁 Đã nộp bài luyện nói! Hoàn thành " + completedCount + "/10 câu — Điểm quy đổi: " + proportionalScore + "/10. Tuyệt vời!");
+            var proportionalScore = Math.min(10, Math.round((completedCount / speakSentences.length) * 10));
+            showToast("🏁 Đã nộp bài luyện nói! Hoàn thành " + completedCount + "/" + speakSentences.length + " câu — Điểm quy đổi: " + proportionalScore + "/10. Tuyệt vời!");
             switchTab('home');
         }
 
         // --- PRACTICE EXAM ---
+        var adaptivePracticeItems = [];
+        var adaptivePracticeGraded = false;
+        function startAdaptivePractice() {
+            var pool = shuffleArray(vocabList.slice());
+            adaptivePracticeItems = pool.slice(0, 10).map(function(word, index) {
+                var distractors = shuffleArray(pool.filter(function(item) { return item.en !== word.en; })).slice(0, 3);
+                var options = shuffleArray([word].concat(distractors));
+                return { id: index + 1, word: word, options: options, answer: options.findIndex(function(item) { return item.en === word.en; }) };
+            });
+            adaptivePracticeGraded = false;
+            var html = '';
+            adaptivePracticeItems.forEach(function(item) {
+                html += '<div class="bg-white border border-indigo-100 rounded-xl p-3 space-y-2" id="adaptive-q-' + item.id + '"><p class="font-extrabold text-indigo-950">' + item.id + '. ' + item.word.en + '</p><div class="grid grid-cols-1 gap-1.5">';
+                item.options.forEach(function(option, optionIndex) {
+                    html += '<label class="flex items-center gap-2 text-xs p-2 rounded-lg bg-slate-50 hover:bg-indigo-50 cursor-pointer"><input type="radio" name="adaptive-' + item.id + '" value="' + optionIndex + '"><span>' + option.vi + '</span></label>';
+                });
+                html += '</div><p class="hidden text-xs font-bold" id="adaptive-fb-' + item.id + '"></p></div>';
+            });
+            var box = document.getElementById('adaptive-lesson-questions');
+            if (box) box.innerHTML = html;
+            var result = document.getElementById('adaptive-lesson-result');
+            if (result) result.innerText = 'Đã tạo bộ 10 câu mới. Chọn nghĩa đúng cho từng từ.';
+            var btn = document.getElementById('adaptive-grade-btn'); if (btn) btn.disabled = false;
+        }
+        function gradeAdaptivePractice() {
+            if (!adaptivePracticeItems.length) { showToast('Bạn hãy tạo bộ câu hỏi trước nhé.'); return; }
+            if (adaptivePracticeGraded) { showToast('Bộ câu hỏi này đã được chấm. Hãy tạo bộ mới để luyện tiếp.'); return; }
+            var unanswered = 0, correct = 0, earned = 0;
+            if (!Array.isArray(appState.adaptiveRewardedWords)) appState.adaptiveRewardedWords = [];
+            adaptivePracticeItems.forEach(function(item) {
+                var selected = document.querySelector('input[name="adaptive-' + item.id + '"]:checked');
+                var fb = document.getElementById('adaptive-fb-' + item.id);
+                if (!selected) { unanswered++; return; }
+                var isCorrect = Number(selected.value) === item.answer;
+                if (isCorrect) {
+                    correct++;
+                    var key = normalizeGameAnswer(item.word.en);
+                    if (appState.adaptiveRewardedWords.indexOf(key) === -1) { appState.adaptiveRewardedWords.push(key); appState.userXP += 1; earned++; }
+                }
+                if (fb) { fb.classList.remove('hidden'); fb.innerText = isCorrect ? '✓ Chính xác: ' + item.word.vi : 'Đáp án đúng: ' + item.word.vi + ' — ' + item.word.ex; fb.classList.add(isCorrect ? 'text-emerald-700' : 'text-rose-700'); }
+            });
+            if (unanswered) { showToast('Bạn còn ' + unanswered + ' câu chưa trả lời.'); return; }
+            adaptivePracticeGraded = true;
+            saveUserProgress(); syncAllUIFromState();
+            var result = document.getElementById('adaptive-lesson-result');
+            if (result) result.innerText = 'Kết quả: ' + correct + '/10 câu đúng · +' + earned + ' XP mới (câu đã luyện trước không cộng lặp).';
+            var btn = document.getElementById('adaptive-grade-btn'); if (btn) btn.disabled = true;
+        }
+
         var examMcqData = [
             {
                 id: 1,
@@ -2544,13 +2493,46 @@
             }
         ];
 
+        var examMcqBank = examMcqData.concat([
+            {id:101,unit:"Unit 1 - Hobbies",question:"My father is interested in ______ old coins.",options:{A:"collect",B:"collecting",C:"collected",D:"to collect"},answer:"B",explanation:"Sau interested in dùng danh từ hoặc V-ing."},
+            {id:102,unit:"Unit 2 - Healthy Living",question:"You should drink enough water ______ you exercise.",options:{A:"before",B:"because",C:"although",D:"but"},answer:"A",explanation:"Before diễn tả thời điểm trước khi tập thể dục."},
+            {id:103,unit:"Unit 3 - Community Service",question:"The students ______ food to the shelter last weekend.",options:{A:"donate",B:"donates",C:"donated",D:"donating"},answer:"C",explanation:"Last weekend là dấu hiệu quá khứ đơn."},
+            {id:104,unit:"Unit 4 - Music & Arts",question:"A person who writes music is a ______.",options:{A:"composer",B:"painter",C:"photographer",D:"visitor"},answer:"A",explanation:"Composer là nhà soạn nhạc."},
+            {id:105,unit:"Unit 5 - Food & Drink",question:"There are ______ oranges in the basket.",options:{A:"much",B:"a little",C:"any",D:"many"},answer:"D",explanation:"Oranges là danh từ đếm được số nhiều."},
+            {id:106,unit:"Unit 6 - School",question:"We have English lessons ______ Tuesday and Thursday.",options:{A:"in",B:"on",C:"at",D:"from"},answer:"B",explanation:"Dùng on trước thứ trong tuần."},
+            {id:107,unit:"Unit 1 - Hobbies",question:"She enjoys ______ photos of flowers.",options:{A:"take",B:"takes",C:"taking",D:"took"},answer:"C",explanation:"Enjoy + V-ing."},
+            {id:108,unit:"Unit 2 - Healthy Living",question:"You should eat less sugar ______ stay healthy.",options:{A:"so",B:"to",C:"but",D:"or"},answer:"B",explanation:"To + động từ nguyên mẫu chỉ mục đích."},
+            {id:109,unit:"Unit 3 - Community Service",question:"We ______ the streets after the storm yesterday.",options:{A:"clean",B:"cleaned",C:"cleans",D:"cleaning"},answer:"B",explanation:"Yesterday là dấu hiệu quá khứ đơn."},
+            {id:110,unit:"Unit 4 - Music & Arts",question:"This painting is ______ than that one.",options:{A:"beautiful",B:"more beautiful",C:"most beautiful",D:"the beautiful"},answer:"B",explanation:"Tính từ dài dùng more + adjective + than."},
+            {id:111,unit:"Unit 5 - Food & Drink",question:"How ______ rice do we need for dinner?",options:{A:"many",B:"much",C:"few",D:"several"},answer:"B",explanation:"Rice là danh từ không đếm được."},
+            {id:112,unit:"Unit 6 - School",question:"The students are reading books in the ______.",options:{A:"library",B:"stadium",C:"market",D:"airport"},answer:"A",explanation:"Library là thư viện."},
+            {id:113,unit:"Unit 1 - Hobbies",question:"My hobby is ______ model cars.",options:{A:"make",B:"made",C:"making",D:"makes"},answer:"C",explanation:"Sau is khi nói về sở thích dùng V-ing."},
+            {id:114,unit:"Unit 2 - Healthy Living",question:"Doing exercise regularly is good ______ your heart.",options:{A:"at",B:"for",C:"with",D:"on"},answer:"B",explanation:"Cụm từ good for nghĩa là tốt cho."},
+            {id:115,unit:"Unit 3 - Community Service",question:"They helped ______ learn to read.",options:{A:"poor",B:"poorer",C:"poorest",D:"the poor"},answer:"D",explanation:"The poor chỉ những người nghèo nói chung."},
+            {id:116,unit:"Unit 4 - Music & Arts",question:"The concert was different ______ the show last year.",options:{A:"from",B:"as",C:"than",D:"with"},answer:"A",explanation:"Cấu trúc different from."},
+            {id:117,unit:"Unit 5 - Food & Drink",question:"Would you like ______ apple juice?",options:{A:"some",B:"many",C:"a few",D:"an"},answer:"A",explanation:"Some thường dùng trong lời mời, đề nghị."},
+            {id:118,unit:"Unit 6 - School",question:"Our school is ______ the post office and the bank.",options:{A:"between",B:"under",C:"through",D:"during"},answer:"A",explanation:"Between dùng khi ở giữa hai địa điểm."},
+            {id:119,unit:"Unit 1 - Hobbies",question:"Which word has a different stress pattern? A. enjoy B. hobby C. music D. picture",options:{A:"enjoy",B:"hobby",C:"music",D:"picture"},answer:"A",explanation:"Enjoy nhấn âm thứ hai; các từ còn lại nhấn âm thứ nhất."},
+            {id:120,unit:"Unit 2 - Healthy Living",question:"You have a headache. You ______ see a doctor.",options:{A:"should",B:"shouldn't",C:"mustn't",D:"couldn't"},answer:"A",explanation:"Should dùng để đưa ra lời khuyên."}
+        ]);
+        var examWritingBank = examWritingData.concat([
+            {id:101,unit:"Unit 1 - Hobbies",prompt:"Viết lại câu dùng <strong>like</strong>:<br><em>&quot;I enjoy reading comics.&quot;</em>",placeholder:"I like...",sampleAnswer:"I like reading comics.",keywords:["like","reading","comics"]},
+            {id:102,unit:"Unit 2 - Healthy Living",prompt:"Nối câu dùng <strong>because</strong>:<br><em>&quot;He goes to bed early. He wants to stay healthy.&quot;</em>",placeholder:"He goes to bed early because...",sampleAnswer:"He goes to bed early because he wants to stay healthy.",keywords:["because","wants","healthy"]},
+            {id:103,unit:"Unit 3 - Community Service",prompt:"Chuyển sang quá khứ đơn:<br><em>&quot;We clean the park every Sunday.&quot;</em>",placeholder:"We cleaned...",sampleAnswer:"We cleaned the park last Sunday.",keywords:["cleaned","park"]},
+            {id:104,unit:"Unit 4 - Music & Arts",prompt:"Viết câu dùng <strong>different from</strong>:<br><em>Pop music / classical music</em>",placeholder:"Pop music is...",sampleAnswer:"Pop music is different from classical music.",keywords:["different","from","classical"]},
+            {id:105,unit:"Unit 5 - Food & Drink",prompt:"Đặt câu hỏi với <strong>How many</strong>:<br><em>There are five eggs.</em>",placeholder:"How many eggs...",sampleAnswer:"How many eggs are there?",keywords:["how many","eggs","are","there"]},
+            {id:106,unit:"Unit 6 - School",prompt:"Viết câu dùng <strong>between</strong>:<br><em>The library is next to the lab and the hall.</em>",placeholder:"The library is...",sampleAnswer:"The library is between the lab and the hall.",keywords:["between","lab","hall"]}
+        ]);
+
         function renderPracticeExam() {
+            examMcqData = shuffleArray(examMcqBank).slice(0, 15);
+            examWritingData = shuffleArray(examWritingBank).slice(0, 5);
             var mcqContainer = document.getElementById('quiz-mcq-container');
             var writingContainer = document.getElementById('quiz-writing-container');
             if (!mcqContainer || !writingContainer) return;
 
             var mcqHtml = '';
-            examMcqData.forEach(function(item) {
+            examMcqData.forEach(function(item, questionIndex) {
                 var optsHtml = '';
                 ['A', 'B', 'C', 'D'].forEach(function(letter) {
                     optsHtml += `
@@ -2567,7 +2549,7 @@
                             <span class="text-[11px] font-bold bg-amber-100 text-amber-900 px-2.5 py-0.5 rounded-full">${item.unit}</span>
                             <span class="text-[11px] font-bold text-slate-400">0.5 điểm</span>
                         </div>
-                        <p class="font-bold text-amber-950 text-sm">Câu ${item.id}: ${item.question}</p>
+                        <p class="font-bold text-amber-950 text-sm">Câu ${questionIndex + 1}: ${item.question}</p>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
                             ${optsHtml}
                         </div>
@@ -2578,14 +2560,14 @@
             mcqContainer.innerHTML = mcqHtml;
 
             var writingHtml = '';
-            examWritingData.forEach(function(wItem) {
+            examWritingData.forEach(function(wItem, writingIndex) {
                 writingHtml += `
                     <div class="p-4 rounded-2xl border border-purple-200 bg-purple-50/30 shadow-sm space-y-3" id="exam-write-box-${wItem.id}">
                         <div class="flex items-center justify-between gap-2">
                             <span class="text-[11px] font-bold bg-purple-100 text-purple-900 px-2.5 py-0.5 rounded-full">${wItem.unit}</span>
                             <span class="text-[11px] font-bold text-slate-400">0.5 điểm</span>
                         </div>
-                        <p class="text-sm font-semibold text-slate-800 leading-relaxed">Câu ${15 + wItem.id}. ${wItem.prompt}</p>
+                        <p class="text-sm font-semibold text-slate-800 leading-relaxed">Câu ${16 + writingIndex}. ${wItem.prompt}</p>
                         <input type="text" id="exam-write-input-${wItem.id}" placeholder="${wItem.placeholder}" class="w-full px-4 py-2.5 rounded-xl border-2 border-purple-200 bg-white focus:outline-none focus:ring-2 focus:ring-purple-400 text-sm font-medium text-slate-900">
                         <div id="exam-write-feedback-${wItem.id}" class="hidden text-xs p-3 rounded-xl"></div>
                     </div>
@@ -2594,7 +2576,10 @@
             writingContainer.innerHTML = writingHtml;
         }
 
+        var quizAttemptSubmitted = false;
+
         function resetPracticeExam() {
+            quizAttemptSubmitted = false;
             renderPracticeExam();
             var resBox = document.getElementById('quiz-saved-result');
             if (resBox) resBox.classList.add('hidden');
@@ -2609,6 +2594,7 @@
         }
 
         function submitQuiz() {
+            if (quizAttemptSubmitted) { showToast('Đề thi này đã được chấm rồi. Hãy bấm Làm lại để tạo đề mới.'); return; }
             var mcqCorrectCount = 0;
             var unansweredMcq = 0;
 
@@ -2697,6 +2683,7 @@
             var finalScore = Number((totalCorrect * 0.5).toFixed(1));
             var xpEarned = Math.round(finalScore * 5);
 
+            quizAttemptSubmitted = true;
             appState.quizCompleted = true;
             appState.quizScore = finalScore;
             appState.userXP += xpEarned;
@@ -2833,24 +2820,392 @@
                 `;
             }
 
+            var completeBtn = document.getElementById('travel-complete-btn');
+            var alreadyVisited = Array.isArray(appState.visitedPlaces) && appState.visitedPlaces.indexOf(landmark) !== -1;
+            if (completeBtn) { completeBtn.disabled = alreadyVisited; completeBtn.innerText = alreadyVisited ? 'Đã nhận thưởng địa điểm này ✓' : 'Hoàn thành tham quan (+15 XP & +1 ⭐ Huy hiệu) 🌟'; completeBtn.classList.toggle('opacity-50', alreadyVisited); }
             if (modal) modal.classList.remove('hidden');
+        }
+
+        // Word scramble lấy từ ngân hàng học liệu, không dùng đáp án cố định.
+        var gameLevels = [];
+        var currentGameIdx = 0;
+        var gameRoundSolved = false;
+        var gameDeck = [];
+        var gameDeckPosition = 0;
+        var gameTotalSolvedThisSession = 0;
+
+        function shuffleArray(items) {
+            var out = items.slice();
+            for (var i = out.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var tmp = out[i]; out[i] = out[j]; out[j] = tmp;
+            }
+            return out;
+        }
+
+        function normalizeGameAnswer(value) {
+            return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z]/g, '');
+        }
+
+        function scrambleWord(word) {
+            var original = String(word || '').toUpperCase().replace(/[^A-Z]/g, '');
+            var letters = original.split('');
+            if (letters.length < 2) return letters.join(' ');
+            var mixed = letters.slice();
+            var attempts = 0;
+            do { mixed = shuffleArray(letters); attempts++; }
+            while ((mixed.join('') === original || mixed.join('') === letters.join('')) && attempts < 50);
+            if (mixed.join('') === original) mixed = letters.slice(1).concat(letters[0]);
+            // Defensive invariant: every displayed character comes from the answer exactly once.
+            if (mixed.slice().sort().join('') !== letters.slice().sort().join('')) mixed = letters.slice(1).concat(letters[0]);
+            return mixed.join(' ');
+        }
+
+        function buildGameDeck() {
+            var seen = {};
+            var candidates = vocabList.filter(function(item) {
+                var answer = normalizeGameAnswer(item.en);
+                if (!/^[A-Z]{4,13}$/.test(answer) || seen[answer]) return false;
+                seen[answer] = true;
+                return true;
+            });
+            gameDeck = shuffleArray(candidates);
+            gameDeckPosition = 0;
+            gameLevels = gameDeck.map(function(item) {
+                return { answer: normalizeGameAnswer(item.en), display: item.en, hint: item.vi, cat: item.cat, scramble: scrambleWord(normalizeGameAnswer(item.en)) };
+            });
+        }
+
+        function nextGameWord() {
+            if (!gameLevels.length || gameDeckPosition >= gameLevels.length) buildGameDeck();
+            currentGameIdx = gameDeckPosition++;
+            gameRoundSolved = false;
+            updateGameUI();
+        }
+
+        function showToast(msg) {
+            var box = document.getElementById('toast-box');
+            var text = document.getElementById('toast-message');
+            if (!box || !text) return;
+            text.innerText = msg;
+            box.classList.remove('hidden');
+            clearTimeout(window.toastTimeout);
+            window.toastTimeout = setTimeout(function() { box.classList.add('hidden'); }, 3500);
+        }
+
+        function updateGameUI() {
+            if (!gameLevels.length) buildGameDeck();
+            var lvl = gameLevels[currentGameIdx];
+            if (!lvl) return;
+            var levelEl = document.getElementById('game-level-num');
+            var countEl = document.getElementById('game-level-total');
+            var catEl = document.getElementById('game-category-tag');
+            var lettersEl = document.getElementById('scrambled-letters');
+            var hintEl = document.getElementById('game-hint-text');
+            var inputEl = document.getElementById('game-word-input');
+            if (levelEl) levelEl.innerText = gameTotalSolvedThisSession + 1;
+            if (countEl) countEl.innerText = gameLevels.length;
+            if (catEl) catEl.innerText = 'Chủ đề: ' + lvl.cat;
+            if (lettersEl) lettersEl.innerText = lvl.scramble;
+            if (hintEl) hintEl.innerText = '💡 Nghĩa tiếng Việt: ' + lvl.hint + ' · Hãy tự sắp xếp chữ cái.';
+            if (inputEl) { inputEl.value = ''; inputEl.disabled = false; inputEl.focus && inputEl.focus(); }
+            var checkBtn = document.getElementById('game-check-btn');
+            if (checkBtn) checkBtn.disabled = false;
+        }
+
+        function checkGameWord() {
+            if (gameRoundSolved) { showToast('Câu này đã được tính điểm rồi. Hãy sang từ tiếp theo nhé!'); return; }
+            var inputEl = document.getElementById('game-word-input');
+            var input = normalizeGameAnswer(inputEl ? inputEl.value : '');
+            var target = gameLevels[currentGameIdx] && gameLevels[currentGameIdx].answer;
+            if (!input) { showToast('Bạn hãy nhập câu trả lời trước nhé.'); return; }
+            if (input === target) {
+                gameRoundSolved = true;
+                gameTotalSolvedThisSession++;
+                if (!Array.isArray(appState.gameRewardedWords)) appState.gameRewardedWords = [];
+                var rewardKey = target;
+                if (appState.gameRewardedWords.indexOf(rewardKey) === -1) { appState.userXP += 10; appState.gameRewardedWords.push(rewardKey); showToast('🎉 Chính xác! +10 XP. Bạn đã giải đúng ' + gameTotalSolvedThisSession + ' từ.'); } else { showToast('🎉 Chính xác! Từ này bạn đã nhận XP trước đó; lượt luyện tập vẫn được ghi nhận.'); }
+                appState.gameWins = (appState.gameWins || 0) + 1;
+                appState.gameCompleted = true;
+                saveUserProgress();
+                syncAllUIFromState();
+                if (inputEl) inputEl.disabled = true;
+                var checkBtn = document.getElementById('game-check-btn');
+                if (checkBtn) checkBtn.disabled = true;
+                window.setTimeout(nextGameWord, 650);
+            } else {
+                showToast('Chưa đúng. Hãy thử sắp xếp lại các chữ cái nhé!');
+            }
+        }
+
+        function skipGameWord() {
+            if (!gameRoundSolved) showToast('Đã bỏ qua từ này. Không cộng điểm; từ sẽ quay lại sau khi hết lượt.');
+            nextGameWord();
+        }
+
+
+        function switchTab(tabId) {
+            try {
+                if (tabId !== 'speaking' && typeof isRecordingVoice !== 'undefined' && isRecordingVoice) {
+                    stopVoiceRecording();
+                }
+            } catch (e) {}
+
+            var allTabs = document.querySelectorAll('.tab-content');
+            for (var i = 0; i < allTabs.length; i++) {
+                allTabs[i].classList.add('hidden');
+            }
+
+            var targetTab = document.getElementById('tab-' + tabId);
+            if (targetTab) {
+                targetTab.classList.remove('hidden');
+            }
+
+            var communitySec = document.getElementById('community-feedback-section');
+            if (communitySec) {
+                if (tabId === 'auth') communitySec.classList.add('hidden');
+                else communitySec.classList.remove('hidden');
+            }
+
+            if (tabId === 'speaking') {
+                updateSpeakSentenceUI();
+            }
+
+            var mainNav = document.getElementById('main-nav-bar');
+            if (tabId === 'auth') {
+                if (mainNav) mainNav.classList.add('hidden');
+            } else {
+                if (mainNav) mainNav.classList.remove('hidden');
+            }
+
+            var navBtns = document.querySelectorAll('.nav-btn');
+            for (var j = 0; j < navBtns.length; j++) {
+                navBtns[j].classList.remove('bg-amber-300', 'text-amber-950', 'shadow-sm', 'font-bold');
+                navBtns[j].classList.add('text-slate-700', 'font-semibold');
+            }
+            var activeNav = document.getElementById('nav-' + tabId);
+            if (activeNav) {
+                activeNav.classList.add('bg-amber-300', 'text-amber-950', 'shadow-sm', 'font-bold');
+                activeNav.classList.remove('text-slate-700', 'font-semibold');
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function syncAllUIFromState() {
+            if (!appState.unitRewardedQuestions || Object.keys(appState.unitRewardedQuestions).length === 0) {
+                appState.unitRewardedQuestions = {};
+                Object.keys(appState.unitAnswers || {}).forEach(function(u) { appState.unitRewardedQuestions[u] = {}; Object.keys(appState.unitAnswers[u] || {}).forEach(function(q) { if (appState.unitAnswers[u][q] && appState.unitAnswers[u][q].correct === true) appState.unitRewardedQuestions[u][q] = true; }); });
+            }
+            if (!Array.isArray(appState.unitRewardedCompletions) || appState.unitRewardedCompletions.length === 0) { appState.unitRewardedCompletions = []; Object.keys(appState.unitAnswers || {}).forEach(function(u) { if (Object.keys(appState.unitAnswers[u] || {}).length >= 4) appState.unitRewardedCompletions.push(String(u)); }); }
+            if (!appState.visitedPlaces) appState.visitedPlaces = [];
+            if (!Array.isArray(appState.speakRewardedSentences)) appState.speakRewardedSentences = [];
+            if (appState.speakRewardedSentences.length === 0 && Number(appState.speakProgress) > 0) { for (var si = 0; si < Math.min(Number(appState.speakProgress), 30); si++) appState.speakRewardedSentences.push(String(si)); }
+            var loggedOutDiv = document.getElementById('auth-logged-out');
+            var loggedInDiv = document.getElementById('auth-logged-in');
+            var syncStatusText = document.getElementById('save-sync-status');
+            var navProfileBtn = document.getElementById('nav-profile');
+
+            if (currentUser) {
+                if (loggedOutDiv) loggedOutDiv.classList.add('hidden');
+                if (loggedInDiv) loggedInDiv.classList.remove('hidden');
+                if (navProfileBtn) navProfileBtn.classList.remove('hidden');
+                var displayUser = document.getElementById('display-username');
+                if (displayUser) displayUser.innerText = currentUser;
+                var navAvatar = document.getElementById('nav-avatar-icon');
+                if (navAvatar) navAvatar.innerText = appState.avatar || '👤';
+                if (syncStatusText) {
+                    syncStatusText.innerHTML = '<span class="text-emerald-700 font-bold"><i class="fa-solid fa-circle-check mr-1"></i> Đang đăng nhập: ' + currentUser + '</span> — Mọi kết quả bài tập được lưu tự động!';
+                }
+                var commentAuthor = document.getElementById('comment-author-input');
+                if (commentAuthor) commentAuthor.value = currentUser;
+
+                var pUser = document.getElementById('profile-username-input');
+                if (pUser) pUser.value = currentUser;
+                var pPronouns = document.getElementById('profile-pronouns-select');
+                if (pPronouns && appState.pronouns) pPronouns.value = appState.pronouns;
+                var pSchool = document.getElementById('profile-school-input');
+                if (pSchool) pSchool.value = appState.school || '';
+                var pBio = document.getElementById('profile-bio-input');
+                if (pBio) pBio.value = appState.bio || '';
+                selectAvatarOption(appState.avatar || '👤');
+            } else {
+                if (loggedOutDiv) loggedOutDiv.classList.remove('hidden');
+                if (loggedInDiv) loggedInDiv.classList.add('hidden');
+                if (navProfileBtn) navProfileBtn.classList.add('hidden');
+                if (syncStatusText) {
+                    syncStatusText.innerText = 'Dữ liệu học lưu cục bộ trên trình duyệt này; không phải hồ sơ bảo mật và chưa đồng bộ thiết bị.';
+                }
+                var commentAuthor = document.getElementById('comment-author-input');
+                if (commentAuthor && !commentAuthor.value) commentAuthor.value = 'Khách tham quan';
+            }
+
+            var userXpEl = document.getElementById('user-xp');
+            if (userXpEl) userXpEl.innerText = appState.userXP;
+            var userLevelEl = document.getElementById('user-level');
+            if (userLevelEl) userLevelEl.innerText = Math.floor(appState.userXP / 100) + 1;
+            var foodCountEl = document.getElementById('food-count');
+            if (foodCountEl) foodCountEl.innerText = appState.foodCount;
+            var speakCountEl = document.getElementById('speak-count-text');
+            if (speakCountEl) speakCountEl.innerText = appState.speakProgress;
+
+            var activeComp = getActiveCompanion();
+            var homeCompIcon = document.getElementById('home-active-companion-badge');
+            var homeCompLabel = document.getElementById('home-active-companion-label');
+            if (homeCompIcon) homeCompIcon.innerText = activeComp.icon;
+            if (homeCompLabel) homeCompLabel.innerText = activeComp.name;
+
+            var shopAvatar = document.getElementById('shop-active-avatar');
+            var shopName = document.getElementById('shop-active-name');
+            var shopPerk = document.getElementById('shop-active-perk');
+            var shopXp = document.getElementById('shop-xp-display');
+            var shopBadge = document.getElementById('shop-badge-display');
+            if (shopAvatar) shopAvatar.innerText = activeComp.icon;
+            if (shopName) shopName.innerText = activeComp.name;
+            if (shopPerk) shopPerk.innerText = activeComp.perkText;
+            if (shopXp) shopXp.innerText = appState.userXP;
+            if (shopBadge) shopBadge.innerText = appState.foodCount;
+
+            var canHint = hasPetHintAbility();
+            document.querySelectorAll('.pet-hint-btn').forEach(function(btn) {
+                if (canHint) {
+                    btn.classList.remove('hidden');
+                    btn.innerText = activeComp.icon + " Trợ giúp (" + activeComp.name + ")";
+                } else {
+                    btn.classList.add('hidden');
+                }
+            });
+
+            renderRewardsShop();
+            renderProgressDashboard();
+            restoreLessonsFromState();
+            updateQuestsUI();
+        }
+
+        function checkUnitQInteractive(unitNum, qNum, userChoice, correctChoice) {
+            var btnsContainer = document.getElementById('u' + unitNum + '-q' + qNum + '-btns');
+            var msg = document.getElementById('u' + unitNum + '-q' + qNum + '-msg');
+            if (!btnsContainer || !msg) return;
+            if (!appState.unitRewardedQuestions) appState.unitRewardedQuestions = {};
+            if (!appState.unitRewardedQuestions[unitNum]) appState.unitRewardedQuestions[unitNum] = {};
+            if (appState.unitAnswers[unitNum] && appState.unitAnswers[unitNum][qNum]) { showToast('Câu này đã được trả lời. Hãy bấm Làm lại để luyện lại nhé.'); return; }
+
+            var buttons = btnsContainer.querySelectorAll('button');
+            buttons.forEach(function(b) {
+                b.disabled = true;
+                b.classList.add('opacity-50', 'cursor-not-allowed');
+            });
+
+            var isCorrect = (userChoice === correctChoice);
+            var expText = (unitExplanations[unitNum] && unitExplanations[unitNum][qNum]) ? unitExplanations[unitNum][qNum] : "";
+            msg.classList.remove('hidden');
+
+            if (isCorrect) {
+                var bonus = getCompanionBonusXP();
+                var totalEarned = 5 + bonus;
+                var bonusNote = bonus > 0 ? (" (gồm +" + bonus + " XP từ " + getActiveCompanion().name + ")") : "";
+                msg.innerHTML = `<p class="font-bold text-emerald-600">✅ Bạn đã đúng! (+${totalEarned} XP${bonusNote})</p>`;
+                if (!appState.unitRewardedQuestions[unitNum][qNum]) { appState.userXP += totalEarned; appState.unitRewardedQuestions[unitNum][qNum] = true; } else { msg.innerHTML = `<p class="font-bold text-emerald-600">✅ Chính xác! (Lượt luyện lại — không cộng XP lần nữa)</p>`; }
+            } else {
+                msg.innerHTML = `
+                    <p class="font-bold text-rose-600">❌ Bạn sai rồi!</p>
+                    <div class="mt-1.5 p-2.5 bg-rose-50 border border-rose-200 rounded-lg text-slate-700 leading-relaxed">
+                        <span class="font-bold text-rose-800">💡 Giải thích:</span> ${expText}
+                    </div>
+                `;
+            }
+
+            if (!appState.unitAnswers[unitNum]) appState.unitAnswers[unitNum] = {};
+            appState.unitAnswers[unitNum][qNum] = { choice: userChoice, correct: isCorrect };
+
+            var completedInUnit = Object.keys(appState.unitAnswers[unitNum]).length;
+            var allUnitQuestionsCorrect = [1, 2, 3, 4].every(function(q) { return appState.unitAnswers[unitNum][q] && appState.unitAnswers[unitNum][q].correct === true; });
+            if (completedInUnit === 4 && allUnitQuestionsCorrect && !(appState.unitRewardedCompletions || []).includes(String(unitNum))) {
+                if (!appState.unitRewardedCompletions) appState.unitRewardedCompletions = [];
+                appState.unitRewardedCompletions.push(String(unitNum));
+                appState.foodCount += 1;
+                showToast("🏅 Chúc mừng! Hoàn thành Unit " + unitNum + ", bạn được thưởng thêm +1 Huy hiệu sao (⭐)!");
+            }
+
+            saveUserProgress();
+            syncAllUIFromState();
+        }
+
+        function resetUnitPractice(unitNum, totalQuestions) {
+            appState.unitAnswers[unitNum] = {};
+            saveUserProgress();
+            syncAllUIFromState();
+            showToast("🔄 Đã đặt lại bài tập Unit " + unitNum + "!");
+        }
+
+        function updateFlashcardUI() {
+            var item = vocabList[currentCardIdx];
+            document.getElementById('vocab-category').innerText = "Chủ đề: " + item.cat;
+            document.getElementById('vocab-current-idx').innerText = currentCardIdx + 1;
+            document.getElementById('vocab-total-idx').innerText = vocabList.length;
+            var vocabCountBadge = document.querySelector('#tab-vocab .rounded-full');
+            if (vocabCountBadge) vocabCountBadge.innerText = vocabList.length + ' từ vựng';
+
+            document.getElementById('card-emoji').innerText = item.emoji;
+            document.getElementById('card-en').innerText = item.en;
+            document.getElementById('card-phonetic').innerText = item.phonetic;
+            document.getElementById('card-vi').innerText = item.vi;
+            document.getElementById('card-ex').innerText = '"' + item.ex + '"';
+
+            if (appState.vocabViewed.indexOf(currentCardIdx) === -1) {
+                appState.vocabViewed.push(currentCardIdx);
+                saveUserProgress();
+            }
+
+            var inner = document.getElementById('flashcard-inner');
+            if (isFlipped && inner) {
+                inner.classList.remove('rotate-y-180');
+                isFlipped = false;
+            }
+        }
+
+        function flipFlashcard() {
+            var inner = document.getElementById('flashcard-inner');
+            if (!inner) return;
+            isFlipped = !isFlipped;
+            if (isFlipped) {
+                inner.classList.add('rotate-y-180');
+            } else {
+                inner.classList.remove('rotate-y-180');
+            }
+        }
+
+        function nextFlashcard() {
+            currentCardIdx = (currentCardIdx + 1) % vocabList.length;
+            updateFlashcardUI();
+        }
+
+        function prevFlashcard() {
+            currentCardIdx = (currentCardIdx - 1 + vocabList.length) % vocabList.length;
+            updateFlashcardUI();
         }
 
         function dismissTravelModal() {
             var modal = document.getElementById('travel-modal');
             if (modal) modal.classList.add('hidden');
+            activeLandmarkKey = null;
         }
 
         function closeTravelModal() {
+            var place = activeLandmarkKey;
             dismissTravelModal();
+            if (!place) { showToast('Không xác định được địa điểm tham quan.'); return; }
+            if (!Array.isArray(appState.visitedPlaces)) appState.visitedPlaces = [];
+            if (appState.visitedPlaces.indexOf(place) !== -1) {
+                showToast('📍 Bạn đã hoàn thành địa điểm này và nhận thưởng trước đó. Xem lại không cộng điểm lần nữa.');
+                return;
+            }
+            appState.visitedPlaces.push(place);
             appState.userXP += 15;
             appState.foodCount += 1;
-            if (activeLandmarkKey && appState.visitedPlaces.indexOf(activeLandmarkKey) === -1) {
-                appState.visitedPlaces.push(activeLandmarkKey);
-            }
             saveUserProgress();
             syncAllUIFromState();
-            showToast("📸 Hoàn thành chuyến tham quan! Bạn nhận được +15 XP và +1 Huy hiệu sao (⭐).");
+            showToast('📸 Hoàn thành chuyến tham quan! +15 XP và +1 Huy hiệu sao.');
         }
 
         var selectedRating = 5;
