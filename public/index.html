@@ -117,6 +117,7 @@
         <!-- Bottom Row: Full Visible Navigation Bar -->
         <nav id="main-nav-bar" class="bg-amber-50/95 border-t border-amber-200/80">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-center sm:justify-start gap-1.5">
+                <button type="button" onclick="openExperienceQR()" id="nav-experience-qr" class="px-3 py-1.5 rounded-xl text-xs font-extrabold text-white bg-blue-700 hover:bg-blue-800 shadow-sm transition whitespace-nowrap cursor-pointer">📱 Trải nghiệm sản phẩm – QR</button>
                 <button type="button" onclick="switchTab('home')" id="nav-home" class="nav-btn px-3 py-1.5 rounded-xl text-xs font-bold text-amber-950 bg-amber-300 shadow-sm transition whitespace-nowrap cursor-pointer">🏠 Trang chủ</button>
                 <button type="button" onclick="switchTab('lessons')" id="nav-lessons" class="nav-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-700 hover:text-amber-950 hover:bg-amber-200/60 transition whitespace-nowrap cursor-pointer">📚 Bài học (Units 1-6)</button>
                 <button type="button" onclick="switchTab('vocab')" id="nav-vocab" class="nav-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-700 hover:text-amber-950 hover:bg-amber-200/60 transition whitespace-nowrap cursor-pointer">🃏 Thẻ từ vựng 3D</button>
@@ -131,6 +132,21 @@
         </nav>
     </header>
 
+
+
+    <!-- Contest organizers and supporting partners -->
+    <section id="contest-partners" aria-label="Đơn vị tổ chức và đồng hành"
+      class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-3">
+      <div class="rounded-2xl border border-slate-200 bg-white shadow-sm px-3 py-3 sm:px-5 sm:py-4">
+        <p class="text-center text-[10px] sm:text-xs font-extrabold tracking-[0.16em] text-slate-500 mb-2">
+          ĐƠN VỊ TỔ CHỨC & ĐỒNG HÀNH HỘI THI
+        </p>
+        <img src="./assets/hoi-thi-logo.png"
+             alt="Các đơn vị tổ chức và đồng hành hội thi"
+             class="block w-full max-w-4xl mx-auto h-auto object-contain"
+             loading="eager" decoding="async">
+      </div>
+    </section>
 
     <div class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-3">
       <div class="rounded-xl border border-sky-200 bg-sky-50 px-4 py-2 text-xs text-sky-900">
@@ -3654,6 +3670,43 @@
             updateSpeakSentenceUI();
             renderPracticeExam();
         });
+    </script>
+
+    <!-- QR modal: scan to experience EduStar -->
+    <div id="experience-qr-modal" class="hidden fixed inset-0 z-[100] bg-slate-950/80 backdrop-blur-sm items-center justify-center p-3 sm:p-6"
+         role="dialog" aria-modal="true" aria-labelledby="experience-qr-title" onclick="if(event.target===this)closeExperienceQR()">
+      <div class="relative w-full max-w-xl max-h-[95vh] overflow-y-auto rounded-3xl bg-white shadow-2xl p-5 sm:p-7 text-center">
+        <button type="button" onclick="closeExperienceQR()" aria-label="Đóng mã QR"
+          class="absolute top-3 right-3 w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-2xl font-bold">×</button>
+        <div class="text-sm font-extrabold tracking-widest text-blue-700 mb-2">EDUSTAR ENGLISH</div>
+        <h2 id="experience-qr-title" class="text-2xl sm:text-3xl font-black text-slate-900 mb-2">Quét mã để trải nghiệm sản phẩm</h2>
+        <p class="text-slate-600 text-sm sm:text-base mb-4">Dùng camera điện thoại để mở website và dùng thử các chức năng.</p>
+        <div class="mx-auto bg-white border-4 border-blue-100 rounded-2xl p-3 w-full max-w-[390px]">
+          <img src="data:image/png;base64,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" alt="Mã QR mở EduStar English" class="block w-full h-auto" />
+        </div>
+        <a href="https://edustarenglishapplol.netlify.app/" target="_blank" rel="noopener noreferrer"
+           class="inline-block mt-4 text-blue-700 underline underline-offset-4 font-bold break-all">https://edustarenglishapplol.netlify.app/</a>
+        <p class="text-xs text-slate-500 mt-3">Nếu đang xem trên điện thoại, chạm vào đường link phía trên để mở trực tiếp.</p>
+        <button type="button" onclick="closeExperienceQR()" class="mt-5 px-7 py-3 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold">Đóng</button>
+      </div>
+    </div>
+
+    <script>
+      function openExperienceQR() {
+        const modal = document.getElementById('experience-qr-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeExperienceQR() {
+        const modal = document.getElementById('experience-qr-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeExperienceQR();
+      });
     </script>
 </body>
 </html>
